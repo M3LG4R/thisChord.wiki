@@ -14,12 +14,12 @@
 | id          | integer   | null false, unique |
 |-------------|-----------|--------------------|
 | invite_link | string    | null false, unique |
-| user_id     | integer   | null false, unique |
+| member_id     | integer | null false, unique |
 | owner_id    | integer   | null false, unique |
 | created_at  | timestamp |                    |
 | updated_id  | timestamp |                    |
 | mod_id      | integer   | maybe              |
-
+| public      | boolean   |
 
 # **Messages**
 
