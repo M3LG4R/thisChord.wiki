@@ -31,3 +31,14 @@
 | created_at | timestamp |                    |
 | updated_id | timestamp |                    |
 | server_id  | integer   |                    |
+
+# **Channels**
+
+| id         | integer   | null false, unique |
+|------------|-----------|--------------------|
+| title      | string    | null false, unique |
+| server_id  | integer   | null false, unique |
+|            | integer   |                    |
+| created_at | timestamp |                    |
+| updated_id | timestamp |                    |
+| server_id  | integer   |                    |
