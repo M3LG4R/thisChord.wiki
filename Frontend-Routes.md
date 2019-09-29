@@ -3,7 +3,7 @@ Our components are organized as follows:
 * Root
    * App
 * Footer
-The following routes, defined in App will render between Ro
+The following routes, defined in App 
 * /
   * Splash
 * /login
@@ -20,4 +20,5 @@ The following routes, defined in App will render between Ro
    * MessageForm
 * /friends
    * FriendsIndex
+
  
