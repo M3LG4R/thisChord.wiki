@@ -1,11 +1,12 @@
 # **Users**
 
-| username        | string    | null false, unique |
+| id         | integer        | null false, unique |
 |-----------------|-----------|--------------------|
+| email           | string    | null false, unique |
+| username        | string    | null false, unique |
 | session_token   | string    | null false, unique |
 | password_digest | string    | null false, unique |
-| id              | integer   | null false, unique |
-| created_at      | timestamp |                    |
+| created_at      | datetime  |                    |
 | updated_id      | timestamp |                    |
 |                 |           |                    |
 
@@ -15,11 +16,10 @@
 |-------------|-----------|--------------------|
 | name        | string    | null false, unique |
 | owner_id    | integer   | null false, unique |
-| created_at  | timestamp |                    |
-| updated_id  | timestamp |                    |
-| mod_id      | integer   | maybe              |
+| created_at  | datetime  |                    |
+| updated_at  | datetime  |                    |
 | public      | boolean   |                    |
-| id          | integer   |                    |
+
 
 
 # **Messages**
@@ -28,10 +28,9 @@
 |------------|-----------|--------------------|
 | body       | string    | null false, unique |
 | author_id  | integer   | null false, unique |
-| id         | integer   |                    |
 | created_at | timestamp |                    |
 | updated_id | timestamp |                    |
-| server_id  | integer   |                    |
+| channel_id  | integer  |                    |
 
 # **Channels**
 
@@ -42,7 +41,7 @@
 | id         | integer   |                    |
 | created_at | timestamp |                    |
 | updated_id | timestamp |                    |
-| server_id  | integer   |                    |
+
 
 # **Server Memberships**
 - Joins table between servers and users
