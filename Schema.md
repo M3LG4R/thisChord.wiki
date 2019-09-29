@@ -6,6 +6,7 @@
 | username        | string    | null false, unique |
 | session_token   | string    | null false, unique |
 | password_digest | string    | null false, unique |
+| image_url       | string    |                    |
 | created_at      | datetime  |                    |
 | updated_id      | timestamp |                    |
 |                 |           |                    |
@@ -19,6 +20,8 @@
 | created_at  | datetime  |                    |
 | updated_at  | datetime  |                    |
 | public      | boolean   |                    |
+| image_url   | string    |                    |
+| invite_code | string    | unique             |
 
 
 
@@ -28,8 +31,8 @@
 |------------|-----------|--------------------|
 | body       | string    | null false, unique |
 | author_id  | integer   | null false, unique |
-| created_at | timestamp |                    |
-| updated_id | timestamp |                    |
+| created_at | datetime  |                    |
+| updated_id | datetime  |                    |
 | channel_id  | integer  |                    |
 
 # **Channels**
@@ -38,7 +41,6 @@
 |------------|-----------|--------------------|
 | title      | string    | null false, unique |
 | server_id  | integer   | null false, unique |
-| id         | integer   |                    |
 | created_at | timestamp |                    |
 | updated_id | timestamp |                    |
 
@@ -55,3 +57,15 @@
 | updated_id | timestamp |                    |
 
 unique[user_id, server_id]
+
+
+# **Direct Messages**
+
+| id           | integer   | null false, unique |
+|------------  |-----------|--------------------|
+| body         | string    | null false         |
+| author_id    | integer   | null false         |
+| recipient_id | integer   | null false         |
+| created_at   | timestamp |                    |
+| updated_id   | timestamp |                    |
+
