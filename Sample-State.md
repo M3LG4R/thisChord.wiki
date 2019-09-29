@@ -60,11 +60,13 @@
      25: {
         body: "I can't believe you've done this",
         author_id: 5,
+        channel_id: 2,
         created_at: Datetime
        },
      28: {
         body: "Good Game, well played.",
         author_id: 8,
+        channel_id: 3,
         created_at: Datetime
       },
   },
