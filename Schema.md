@@ -8,7 +8,7 @@
 | password_digest | string    | null false, unique |
 | image_url       | string    |                    |
 | created_at      | datetime  |                    |
-| updated_id      | timestamp |                    |
+| updated_at      | datetime  |                    |
 |                 |           |                    |
 
 # **Servers**
@@ -32,7 +32,7 @@
 | body       | string    | null false, unique |
 | author_id  | integer   | null false, unique |
 | created_at | datetime  |                    |
-| updated_id | datetime  |                    |
+| updated_at | datetime  |                    |
 | channel_id  | integer  |                    |
 
 # **Channels**
@@ -42,7 +42,7 @@
 | title      | string    | null false, unique |
 | server_id  | integer   | null false, unique |
 | created_at | timestamp |                    |
-| updated_id | timestamp |                    |
+| updated_at | timestamp |                    |
 
 
 # **Server Memberships**
@@ -54,7 +54,7 @@
 | server_id  | integer   | null false         |
 | user_id    | integer   | null false,        |
 | created_at | timestamp |                    |
-| updated_id | timestamp |                    |
+| updated_at | timestamp |                    |
 
 unique[user_id, server_id]
 
@@ -67,5 +67,5 @@ unique[user_id, server_id]
 | author_id    | integer   | null false         |
 | recipient_id | integer   | null false         |
 | created_at   | timestamp |                    |
-| updated_id   | timestamp |                    |
+| updated_at   | timestamp |                    |
 
